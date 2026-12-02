@@ -1,0 +1,6 @@
+# local work files, not part of the site
+shots/
+guide.pdf
+*.py
+*.sh
+__pycache__/
